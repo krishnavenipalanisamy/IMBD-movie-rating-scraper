@@ -8,6 +8,8 @@ driver = webdriver.Chrome(
     service=Service(ChromeDriverManager().install())
 )
 
+
+
 driver.get("https://www.imdb.com/chart/top/")
 
 time.sleep(5)
